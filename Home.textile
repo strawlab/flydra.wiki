@@ -2,4 +2,4 @@ Welcome to the flydra wiki!
 
 *Various documentation about flydra*
 
-Floris van Breugel's google doc full of installation and running notes. https://docs.google.com/document/d/1b0rqUncDXsHOt-A6Rgb_SKYExsnNaFgvZ4RZ43vIsec/edit?hl=en&authkey=CNeN-J0N
+[[Floris van Breugel's google doc full of installation and running notes.|https://docs.google.com/document/d/1b0rqUncDXsHOt-A6Rgb_SKYExsnNaFgvZ4RZ43vIsec/edit?hl=en&authkey=CNeN-J0N]] 
