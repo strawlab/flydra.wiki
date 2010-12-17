@@ -11,3 +11,11 @@ Welcome to the flydra wiki!
 [[Installing the Basler backend, "Pylon for Linux" for Flydra|Basler-Pylon-for-Linux-backend]]
 
 [[The signup page for the email list|http://code.astraw.com/cgi-bin/mailman/listinfo/flydra]]
+
+
+*Tools and projects that use Flydra*
+(This will get a dedicated wiki page once it's long enough.)
+
+* [[https://github.com/florisvb/floris_ros_flydra|https://github.com/florisvb/floris_ros_flydra]]
+  nodes/flydra_listener.py
+  nodes/liveviewer.py
