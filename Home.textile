@@ -6,6 +6,8 @@ Welcome to the flydra wiki!
 
 [[The data analysis webapp|http://flydra.astraw.com/]] (requires custom login -- contact Andrew to setup.)
 
-[[Floris van Breugel's google doc full of installation and running notes.|https://docs.google.com/document/d/1b0rqUncDXsHOt-A6Rgb_SKYExsnNaFgvZ4RZ43vIsec/edit?hl=en&authkey=CNeN-J0N]] 
+[[Floris van Breugel's google doc full of installation and running notes.|https://docs.google.com/document/d/1b0rqUncDXsHOt-A6Rgb_SKYExsnNaFgvZ4RZ43vIsec/edit?hl=en&authkey=CNeN-J0N]]
+
+[[Installing the Basler backend, "Pylon for Linux" for Flydra|Basler-Pylon-for-Linux-backend]]
 
 [[The signup page for the email list|http://code.astraw.com/cgi-bin/mailman/listinfo/flydra]]
