@@ -6,7 +6,7 @@
 
 Basler's secret link to their pylon Linux package
 
-[[ftp://Pylon4Linux-ro:h50UZgkl@ftp.baslerweb.com|ftp://Pylon4Linux-ro:h50UZgkl@ftp.baslerweb.com]]
+ftp://Pylon4Linux-ro:h50UZgkl@ftp.baslerweb.com
 
 (found on an FAQ page:
 
@@ -16,7 +16,7 @@ they will also send (email) you the above link if you ask); Note that the link o
 
 They (Basler) provide packages for SuSE and Ubuntu, but both are (at time of writing) targeted at old releases of these distributions.  In these instructions, we consider the most general solution, using the generic release: pylon-2.1.0-1747-bininst-32.tar.bz2  If you had trouble reading the directories found from the above FTP URL, try this direct URL:
 
-[[ftp://Pylon4Linux-ro:h50UZgkl@ftp.baslerweb.com/Pylon-2.1.0/pylon-2.1.0-1747-bininst-32.tar.bz2|ftp://Pylon4Linux-ro:h50UZgkl@ftp.baslerweb.com/Pylon-2.1.0/pylon-2.1.0-1747-bininst-32.tar.bz2]]
+ftp://Pylon4Linux-ro:h50UZgkl@ftp.baslerweb.com/Pylon-2.1.0/pylon-2.1.0-1747-bininst-32.tar.bz2
 
 If these fail, contact me, Scott Livingston <slivingston@caltech.edu>, for a copy of the files.
 
