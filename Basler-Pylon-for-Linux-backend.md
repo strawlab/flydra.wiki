@@ -41,10 +41,11 @@ $ sudo ln -s /opt/pylon/lib/genapi /usr/lib/genapi
 $ sudo ln -s /opt/pylon/share/pylon /usr/share/pylon
 ```
 
-For some unknown reason, PylonViewerApp and possibly other programs under /opt/pylon/bin complain unless the following environment variable is set
+For some unknown reason, PylonViewerApp and possibly other programs under /opt/pylon/bin complain unless the following environment variables are set
 
 ```console
 $ export GENICAM_ROOT_V1_1=/opt/pylon
+$ export GENICAM_LOG_CONFIG=/opt/pylon/share/genicam/log/config/DefaultLogging.properties
 ```
 
 Finally, to make the recently installed libraries visible, update your library search path
