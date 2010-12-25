@@ -2,7 +2,7 @@ Welcome to the flydra wiki!
 
 *Various documentation about flydra*
 
-[[The "official" documentation|https://code.astraw.com/flydra-doc/]] (Use "flydra" and "flydra" as username and password.)
+[[The "official" documentation|https://code.astraw.com/flydra-doc/]] (Use "flydra" and "flydra" as username and password.) See [[here|https://code.astraw.com/flydra-doc/getting_started.html#editing-the-documentation]] for instructions on editing this documentation.
 
 [[The data analysis webapp|http://flydra.astraw.com/]] (requires custom login -- contact Andrew to setup.)
 
