@@ -12,6 +12,7 @@ Welcome to the flydra wiki!
 
 [[The signup page for the email list|http://code.astraw.com/cgi-bin/mailman/listinfo/flydra]]
 
+[[Towards open sourcing the flydra code|towards-open-sourcing-the-flydra-code]]
 
 *Tools and projects that use Flydra*
 (This will get a dedicated wiki page once it's long enough.)
