@@ -85,11 +85,13 @@ $ sudo ifconfig eth1 up 192.168.3.1
 
 Note that if a mistake is made, you can always take the interface down and try again: ("sudo ifconfig eth1 down").  To make this permanent, append to the /etc/network/interfaces file
 
+```console
 auto eth1
 iface eth1 inet static
         address 192.168.3.1
         netmask 255.255.255.0
         gateway 192.168.3.1
+```
 
 Now, to configure the camera (please recall, we attached it to the network as above, and it has an appropriate address as assigned by the local DHCP server), open the Basler Pylon IpConfigurator application:
 
