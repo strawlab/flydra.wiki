@@ -20,3 +20,7 @@ Welcome to the flydra wiki!
 * [[https://github.com/florisvb/floris_ros_flydra|https://github.com/florisvb/floris_ros_flydra]]
   nodes/flydra_listener.py
   nodes/liveviewer.py
+
+*Testing/continuous integration*
+
+[[buildbot waterfall page for flydra unit tests|http://flydra.bb.astraw.com/waterfall]]
