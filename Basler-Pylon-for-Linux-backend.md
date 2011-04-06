@@ -131,5 +131,62 @@ The rest of the build and install process is as normal.  Note that, if CMake fai
 
 ```console
 $ cd /home/scott/scm/motmot/libcamiface
-$ cmake .
+$ mkdir build
+$ cd build
+$ cmake ..
 ```
+
+
+## Example installation of fview, and libcamiface built for Basler Pylon.
+
+As a specific (and brief) use case, consider that all of the above steps have been completed.  That is, you have installed the Basler Pylon software and can ping the camera.  Now you wish to install fview and stream images from the camera.  To install [fview](http://code.astraw.com/projects/motmot/fview.html) using Andrew Straw's public Ubuntu package repository (adding it to your apt source list is easy but outside the scope of this article), enter
+
+```console
+$ sudo apt-get install python-motmot-fview
+```
+
+As part of the installation, apt-get will handle dependencies automatically and, importantly, install a version of libcamiface that does not support Basler. Thus let us build libcamiface from source and replace the apt-get installed edition. (Admittedly this is sloppy; however it is fast and easy.)  Create a directory under which to place the sources, and pull from the GitHub repo:
+
+```console
+$ mkdir scm
+$ cd scm
+$ git clone https://github.com/motmot/libcamiface.git
+```
+
+Now set appropriate environment variables and build the library, as noted above (and repeated here for convenience):
+
+```console
+$ export BASLER_PYLON_INCLUDE_PATH=/opt/pylon/include
+$ export BASLER_PYLON_LIB_PATH=/opt/pylon/lib
+$ cd libcamiface
+$ mkdir build
+$ cd build
+$ cmake ..
+$ make
+$ sudo make install
+```
+
+Finally, delete the edition of the library installed by apt-get:
+
+```console
+$ sudo rm -ri /usr/lib/*libcam*
+```
+where you the flag "-i" is included to require confirmation before deleting, just to be sure.  In my setup, the dialog was
+```console
+rm: remove symbolic link `/usr/lib/libcam_iface_dc1394.so.0'? y
+rm: remove regular file `/usr/lib/libcam_iface_dc1394.so.0.6.2'? y
+rm: remove symbolic link `/usr/lib/libcam_iface_mega.so.0'? y
+rm: remove regular file `/usr/lib/libcam_iface_mega.so.0.6.2'? y
+```
+
+In many situations, you must also augment the system library search path to find the basler-linked libcamiface.
+```console
+$ export LD_LIBRARY_PATH=$LD_LIBRARY_PATH:/usr/local/lib
+```
+
+You may also need to append this statement to the end of your shell init script (so that it is set automatically each time you login). E.g., with bash this can be done by
+```console
+$ echo 'export LD_LIBRARY_PATH=$LD_LIBRARY_PATH:/usr/local/lib' >> ~/.bashrc
+```
+
+Test the result by running fview.
