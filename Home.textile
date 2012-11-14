@@ -24,3 +24,5 @@ Welcome to the flydra wiki!
 *Testing/continuous integration*
 
 [[buildbot waterfall page for flydra unit tests|http://flydra.bb.astraw.com/waterfall]]
+
+[[Paolo Segre's flydra installation instructions|Paolo-Segre's-flydra-installation-instructions]]
