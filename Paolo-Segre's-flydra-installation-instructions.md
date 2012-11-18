@@ -12,7 +12,7 @@ Needed:
 *         sudo apt-key add astraw-archive-keyring.gpg
 
 
-2.) add “http://debs.strawlab.org precise/” to /etc/apt/sources.list
+2.) add “deb http://debs.strawlab.org precise/” to /etc/apt/sources.list
 
 
 3.) install the following packages:
@@ -42,7 +42,7 @@ Needed:
 * 	python-nose
 * 	python-motmot-realtimeimageanalysis-ipp
 * 	python-sympy
-* 	pythonh5py
+* 	python-h5py
 * 	python-cherrypy3
 * 	python-scipy
 * 	python-matplotlib
