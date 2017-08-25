@@ -8,8 +8,6 @@ Welcome to the flydra wiki!
 
 [[Installing the Basler backend, "Pylon for Linux" for Flydra|Basler-Pylon-for-Linux-backend]]
 
-[[Towards open sourcing the flydra code|towards-open-sourcing-the-flydra-code]]
-
 *Tools and projects that use Flydra*
 (This will get a dedicated wiki page once it's long enough.)
 
