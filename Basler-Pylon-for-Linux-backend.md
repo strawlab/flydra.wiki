@@ -1,5 +1,42 @@
 # Installing the Basler backend, "Pylon for Linux" for Flydra
 
+# 2018/11/04 Update
+
+Tested on Ubuntu 16.04.5 LTS 64-bit.
+
+Download pylon installation file (Ubuntu accepts Debian installer *.deb) from the official [Basler Website](https://www.baslerweb.com/en/sales-support/downloads/software-downloads/). Install the package:
+
+```
+ $ sudo dpkg -i pylon_5.X.XX.XXXXX-deb0_amd64.deb
+```
+
+NOTE: we noticed that pylon 5.1.0.12682 has a bug that partially blocks the screen. No such bug, however, is in the  earlier version 5.0.12.11829.
+
+To run the pylon software, go to the default folder (unless you decided to install it somewhere else) and run PylonViewer:
+
+```
+$ cd /opt/pylon5/bin/
+$ ./PylonViewerApp
+```
+
+USB3 cameras are likely to be recognized automatically. For GigE cameras, use the configuration tool:
+
+```
+$ ./IpConfigurator
+```
+
+For testing purposes Basler GigE cameras can be connected to a computer directly (with an external power supply). If the camera is not recognized, try manual network configuration:
+
+```
+$ sudo ifconfig eth1 down
+$ sudo ifconfig eth1 up 169.254.1.1
+```
+
+Replace eth1 with with the name of the interface you want to use locally with the camera (see `ifconfig`). If this worked, the pylon software should be able to detect your camera.
+
+
+# Original recipe:
+
 **N.B.**, these notes are true at time of writing, for my (Scott Livingston) application in Murray's lab, but slight naming variations may be required for your system (or if versions change, etc.).  Also, I am working on 32-bit hardware, hence do not consider the 64-bit case.  For the most part, a good start in that direction is to replace "32" with "64" in the notes below.
 
 ## Pylon software/development files.
